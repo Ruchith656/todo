@@ -1,0 +1,21 @@
+# ──────────────────────────────────────────────────────────────────────────
+# To-Do List App — Python dependencies
+# ──────────────────────────────────────────────────────────────────────────
+# Core application uses ONLY Python standard-library modules:
+#   • tkinter     — GUI toolkit (ships with Python on Windows & macOS)
+#   • json        — Read / write tasks.json
+#   • os          — Check file existence
+#   • datetime    — Auto-stamp each task with created_at timestamp
+#
+# No pip install is needed to run the core app.
+# ──────────────────────────────────────────────────────────────────────────
+
+# ── Linux only: if tkinter is missing, install it via your package manager:
+# Ubuntu/Debian:  sudo apt-get install python3-tk
+# Fedora:         sudo dnf install python3-tkinter
+
+# ── Optional future enhancements — uncomment when you add these features:
+# tkcalendar==1.6.1    # Calendar date-picker widget
+# ttkthemes==3.2.3     # Extra polished Ttk themes (Arc, Equilux, etc.)
+# Pillow==10.3.0       # Image support for task icons / avatars
+# pandas==2.2.2        # CSV export with rich data manipulation
